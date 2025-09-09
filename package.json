@@ -1,0 +1,23 @@
+{
+  "name": "crud",
+  "version": "1.0.0",
+  "description": "This is node CRUD opration",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/umeshkrd/node-crud.git"
+  },
+  "author": "Umesh Karad",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/umeshkrd/node-crud/issues"
+  },
+  "homepage": "https://github.com/umeshkrd/node-crud#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
